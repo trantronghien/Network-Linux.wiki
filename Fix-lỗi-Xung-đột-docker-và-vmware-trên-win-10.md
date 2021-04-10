@@ -21,8 +21,10 @@
 
 ### Cách khắc phục
 ```
-==> mở cmd administrator run lần lượt
+==> mở powershell administrator run lần lượt
 + dism.exe /Online /Enable-Feature:Microsoft-Hyper-V /All
++ dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
++ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
 + bcdedit /set hypervisorlaunchtype auto
 + tìm gpedit.msc -> Computer Configuration - Administrative Templates - System - Device Guard - Turn on Virtualization Based Security (enable)
 + cuối cùng reset windown
