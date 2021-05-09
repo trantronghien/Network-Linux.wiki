@@ -1,5 +1,5 @@
 # Các chế độ mạng trong vmware
-+ Chế độ Bridge: ở chế độ này thì card mạng trên máy ảo sẽ được gắn vào VMnet0 và VMnet0 này liên kết trực tiếp với card mạng vật lý. Ở chế độ này máy ảo sẽ kết nối internet thông qua lớp card mạng vật lý và có **chung lớp mạng với card mạng vật lý**.
++ Chế độ Bridge: ở chế độ này thì card mạng trên máy ảo sẽ được gắn vào VMnet0 và VMnet0 này liên kết trực tiếp với card mạng vật lý. Ở chế độ này máy ảo sẽ kết nối internet thông qua lớp card mạng vật lý và có **chung lớp mạng với card mạng vật lý**, vì vậy máy khác trong mạng lan có thể truy cập được.
 
 + Chế độ NAT: ở chế độ này thì card mạng của máy ảo kết nối với VMnet8, VNnet8 cho phép máy ảo đi internet thông qua cơ chế NAT (NAT device). Lúc này lớp **mạng bên trong máy ảo khác hoàn toàn với lớp mạng của card vật lý bên ngoài**. IP của card mạng sẽ được cấp bởi DHCP VMnet8 cấp, trong trường hợp bạn muốn thiết lập IP tĩnh cho card mạng máy ảo bạn phải đảm bảo chung lớp mạng với VNnet8 thì máy ảo mới có thể đi internet.
 
