@@ -6,6 +6,8 @@
 
 ## Cách thức hoạt động của DDNS
 * Theo đó, DDNS tạo ra 1 chương trình đặc biệt chạy trên máy tính của người dùng gọi là Dynamic DNS Client. Chương trình này có nhiệm vụ theo dõi, kiểm tra sự thay đổi của địa chỉ IP tại host. Khi có thay đổi xảy ra, Dynamic DNS Client sẽ thông báo cho hệ thống DNS. Đồng thời cập nhật thông tin mới vào cơ sở dữ liệu trước đó. Dù máy chủ có thường xuyên thay đổi địa chỉ IP thì hệ thống DNS vẫn tìm được và trỏ địa chỉ tên miền về đúng địa chỉ IP mới một cách chính xác.
+
+![](https://github.com/trantronghien/linux-learn/blob/master/network/dyndns.png)
 ## Một số dịch vụ Dynamic DNS miễn phí 
 * Securepoint DynDNS.
 * Dynu.
