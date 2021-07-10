@@ -7,7 +7,7 @@
   * `[user@]desk_host:]des_file` đường dẫn file, thư mục đích muốn copy - ý nghĩa tương tự như trên
   * `[OPTIONS]` các thiết lập cho thêm vào nếu muốn, như cho thêm tham số -r để đệ quy copy cả thư mục, các file, thư mục con theo đường dẫn
 
-+ example copy từ một máy linux -> win:
++ example copy từ một máy linux -> win: powershell windown có cài sẳn scp 
   + `scp root@192.168.1.99:/home/data/1.txt "C:\data\1.txt"`
 
 # SSHFS là gì? 
@@ -15,5 +15,23 @@
 ### ví dụ đối với windown:
 + phần mềm cần cài: `WinFsp` và `SSHFS-Win` tại [đây](https://github.com/billziss-gh/sshfs-win)
 + sau đó vào This PC > Map Network Drive nhập `\\sshfs\USER@HOST[\PATH]`
+
+# RDP (Remote Desktop Protocol)
++ Truy cập và điều kiển máy tính khác từ xa qua giao diện đồ họa. Kể cả linux
+### cái cài đặt RDP vào ubuntu:
+```
+1. cài đặt  xrdp
+     sudo apt update sudo apt install xrdp
+2.  enable xrdp
+     sudo systemctl enable --now xrdp
+3. allow với port mặc định  3389
+     sudo ufw allow from any to any port 3389 proto tcp
+4. tìm địa chỉ của máy
+     ifconfig
+5. log out ra khỏi máy ubuntu nếu remote trên cùng 1 user nếu không sẽ bị màn hình đen khi connect vào
+6. ở máy windown mở Remote Desktop
+    - computer: nhập ip máy cần remote
+    - user/passwr
+```
 
 
