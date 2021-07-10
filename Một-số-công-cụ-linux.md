@@ -7,7 +7,7 @@
   * `[user@]desk_host:]des_file` đường dẫn file, thư mục đích muốn copy - ý nghĩa tương tự như trên
   * `[OPTIONS]` các thiết lập cho thêm vào nếu muốn, như cho thêm tham số -r để đệ quy copy cả thư mục, các file, thư mục con theo đường dẫn
 
-+ example copy từ một máy linux -> win: powershell windown có cài sẳn scp 
++ example copy từ một máy linux -> win: ở windows powershell có cài sẵn `scp` 
   + `scp root@192.168.1.99:/home/data/1.txt "C:\data\1.txt"`
 
 # SSHFS là gì? 
