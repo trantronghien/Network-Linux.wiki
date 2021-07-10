@@ -9,3 +9,6 @@
 
 + example copy từ một máy linux -> win:
   + `scp root@192.168.1.99:/home/data/1.txt "C:\data\1.txt"`
+
+# SSHFS là gì? 
++ là một công cụ dùng để mount thư mục của máy remote vào máy local, kể cả khác hệ điều hành nhé
