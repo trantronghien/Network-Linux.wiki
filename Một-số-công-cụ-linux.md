@@ -12,3 +12,8 @@
 
 # SSHFS là gì? 
 + là một công cụ dùng để mount thư mục của máy remote vào máy local, kể cả khác hệ điều hành nhé
+### ví dụ đối với windown:
++ phần mềm cần cài: `WinFsp` và `SSHFS-Win` tại [đây](https://github.com/billziss-gh/sshfs-win)
++ sau đó vào This PC > Map Network Drive nhập `\\sshfs\USER@HOST[\PATH]`
+
+
