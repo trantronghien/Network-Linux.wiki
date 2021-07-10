@@ -1,3 +1,20 @@
+# SSH
++ là Secure Shell, là một giao thức điều khiển từ xa cho phép người dùng kiểm soát và chỉnh sửa server từ xa qua Internet.
+
+### Cài đặt ssh ubuntu
+1. Cài đặt openssh-server
+   + `sudo apt-get install openssh-server`
+2. Chỉnh sửa file config etc/ssh/sshd_config  `sudo gedit etc/ssh/sshd_config`
+   + example chỉnh 1 số thông số cơ bản
+```
+- Port 22
+- LoginGraceTime 2m
+- MaxAuthTries 6
+- MaxSessions 10
+```
+3. enable ssh  `sudo systemctl enable ssh`
+4. Restart ssh `sudo service ssh restart`
+5. connect ssh `ssh username:ip_addresss`
 # SCP (secure copy )
 + là tập lệnh copy file hoặc thư mục từ máy local -> server(remote) hoặc từ máy remote -> máy remote
 ### Cú pháp cơ bản như sau:
