@@ -49,6 +49,7 @@ x – Execute
 + **Phân quyền file và folder**
 > + `chmod <quyền_cần_set> <tên_thư_muc_hoặc_file>`
 > + `chmod -Rf <quyền_cần_set> <tên_thư_muc_hoặc_file>` thêm tham số `-Rf` khi muốn apply quyền cho tất cả **thư mục con và file**
+> + **ví dụ** `chmod -Rf 755 dir_ketoan`
 ![](https://github.com/trantronghien/linux-learn/blob/master/user_group/permissions_linux.png)
 + **Phân quyền từng _user_ hoặc _group_ cụ thể**
  > + `chown [tên user]: [tên nhòm] [tên file hoặc thư mục]`
