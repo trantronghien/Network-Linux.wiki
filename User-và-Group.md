@@ -46,9 +46,14 @@ x – Execute
 - -  No permission
 ```
 ### Lệnh phân quyền
-+ `chmod <quyền_cần_set> <tên_thư_muc_hoặc_file>`
-+ `chmod -Rf <quyền_cần_set> <tên_thư_muc_hoặc_file>` thêm tham số `-Rf` khi muốn apply quyền cho tất cả **thư mục con và file**
-+ Bảng số phân quyền:
++ **Phân quyền file và folder**
+> + `chmod <quyền_cần_set> <tên_thư_muc_hoặc_file>`
+> + `chmod -Rf <quyền_cần_set> <tên_thư_muc_hoặc_file>` thêm tham số `-Rf` khi muốn apply quyền cho tất cả **thư mục con và file**
+![](https://github.com/trantronghien/linux-learn/blob/master/user_group/permissions_linux.png)
++ **Phân quyền từng _user_ hoặc _group_ cụ thể**
+ > + `chown [tên user]: [tên nhòm] [tên file hoặc thư mục]`
+ > + ví dụ: `chown -Rf user1:ketoan_group ketoan_dir` cho user1 và group ketoan_group.   `chown -Rf :ketoan_group ketoan_dir`  :ketoan_group để cấp quyền cho toàn group.
++ **Bảng số phân quyền:**
 ```
 No.   Permission Type                    Symbol
 0       No Permission                      ---
