@@ -15,6 +15,8 @@
  > 6. Thư mục chính của người dùng.
  > 7. Shell đăng nhập (mặc định là /bin/bash).
 
+### lệnh `su` chuyển đổi user
++ `su <username>` Nếu bạn không chỉ định tên user, thì root được coi là tùy chọn mặc định. Lệnh chuyển sang rool  `su -root hoặc su-, su root hoặc su.`
 ### Có 2 loại tài khoản
  + Tài khoản hệ thống:  tài khoản được tạo ra khi bạn cài đặt Linux.
  + Tài khoản Thường: Được tạo ra từ tài khoản hệ thống hoặc tài khoản khác có quyền sudo.
