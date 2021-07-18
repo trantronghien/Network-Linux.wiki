@@ -118,7 +118,7 @@ User(owner) được cấp quyền đọc, ghi, thực thi và cấp quyền đ�
 chmod u=rwx,g=r,o= filename
 ```
 
-### Thay đổi owner và group
+### Thay đổi owner và group quyền cho file hoặc folder
 + Để thay đổi user: `sudo chown <username> <filename>`
 + Để thay đổi group:  `sudo chgrp <groupname> <filename>`
 + Để thay đổi cả user và group:  `sudo chown <username>:<groupname> <filename>`
