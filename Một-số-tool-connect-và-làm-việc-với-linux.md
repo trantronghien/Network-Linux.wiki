@@ -17,6 +17,7 @@
 5. connect ssh `ssh username:ip_addresss`
 # SCP (secure copy )
 + là tập lệnh copy file hoặc thư mục từ máy local -> server(remote) hoặc từ máy remote -> máy remote
++ phần mềm có UI cho windows [winscp](https://winscp.net/eng/download.php)
 ### Cú pháp cơ bản như sau:
 * `scp [OPTION] [user_src@]src_host:]src_file [user@]desk_host:]des_file`
 + Trong đó:
