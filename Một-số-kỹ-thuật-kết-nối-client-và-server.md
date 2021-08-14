@@ -16,6 +16,7 @@
 # HTTP Connection
 + qua giao thức http
 # MQTT over Websocket
++ **ý tưởng hoạt động:** dữ liệu được gửi là của giao thức MQTT nhưng handle gửi nhận là websocket 
 ## HTTP Regular
 + client request và server response
 ## HTTP polling
